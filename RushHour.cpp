@@ -8,7 +8,7 @@ using namespace std;
 //  CONSTANTS
 
 const int BOARD    = 20;        // board is BOARD x BOARD cells
-const int CELL     = 40;        // size of one cell in pixels
+const int CELL     = 40;        // size of one cell in pixels.
 const int WIN_W    = 1020;
 const int WIN_H    = 840;
 const int PANEL_X  = BOARD * CELL;   // side panel starts here (x = 800)
