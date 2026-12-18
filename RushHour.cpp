@@ -1,4 +1,4 @@
-// Frees all dynamically allocated board and entity arrays.
+// Frees all dynamically allocated board and entity arrays
 void freeGame() {
     if (grid) {
         for (int r = 0; r < BOARD; r++) delete[] grid[r];
